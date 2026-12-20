@@ -41,9 +41,11 @@ None. Re-checked 2026-12-20 (`pnpm audit`: no known vulnerabilities).
 
 ## Active supply-chain exceptions
 
-None.
+- `typescript` 7.1.2 and its `@typescript/typescript-*` platform packages (published 2026-12-17) came in on 2026-12-21 inside the 5-day gate: Edu's exception for this round. `pnpm-workspace.yaml` `minimumReleaseAgeExclude` names both at 7.1.2 exactly, because pnpm 12 checks the lockfile against the gate on every frozen install. Remove both entries on or after 2026-12-23.
 
 ## Last upgrade pass (2026-12-20)
+
+**Gate exception, 2026-12-21:** `typescript` 7.0.2 -> 7.1.2. See Active supply-chain exceptions.
 
 Base `73954d6` (`main`), gate 5 days, no PR (manual run, local branch `chore/deps-upgrade` only). First pass: this file is new.
 
@@ -61,12 +63,11 @@ Base `73954d6` (`main`), gate 5 days, no PR (manual run, local branch `chore/dep
 
 | Package | Wanted | Reason |
 | ------- | ------ | ------ |
-| `typescript` | 7.1.2 | Published 2026-12-17, inside the gate until 2026-12-22. No older 7.1.x. |
 | `pnpm` | 12.30.1 | Published 2026-12-17, inside the gate until 2026-12-22. |
 
 **Nested refresh:** `pnpm update` no-op. **Security:** `pm audit-fix` exit 0, "0 vulnerabilities remain".
 
-**Still outdated after this pass:** `typescript` 7.1.2 (inside the gate, not listed by pnpm 12's `outdated`).
+**Still outdated after this pass:** `pnpm` 12.30.1, inside the gate (Skipped).
 
 **LLM models:** none; the CLI calls no model (Supadata is a transcript API).
 
