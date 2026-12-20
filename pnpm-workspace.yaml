@@ -1,4 +1,8 @@
 packages: [.]
 minimumReleaseAge: 7200 # minutes = 5 days; npm supply-chain gate
+# Edu's exception of 2026-12-21: TypeScript 7.1.2, published 2026-12-17. Remove after 2026-12-23.
+minimumReleaseAgeExclude:
+  - typescript@7.1.2
+  - "@typescript/typescript-*@7.1.2"
 # Node 26 runs the .ts files directly; fail on another version instead of at runtime.
 engineStrict: true
