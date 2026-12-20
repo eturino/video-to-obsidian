@@ -19,7 +19,7 @@
   "homepage": "https://github.com/eturino/video-to-obsidian#readme",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "start": "node --env-file-if-exists=.env src/cli.ts",
     "test": "node --test tests/",
